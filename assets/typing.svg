@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="56" viewBox="0 0 760 56" role="img" aria-label="Building POS systems with Bakong KHQR | Laravel · React · Node.js · SQL | Turning real shop problems into software | Open to work in Phnom Penh, Cambodia">
+<style>.cur{animation:bl 1s steps(1) infinite}@keyframes bl{50%{fill-opacity:0}}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+
+<clipPath id="c0"><rect x="140" y="0" width="481" height="56">
+  <animate attributeName="width" values="0;481;481;0;0" keyTimes="0;0.11;0.19;0.245;1" dur="16s" begin="0s" repeatCount="indefinite"/></rect></clipPath>
+<text x="140" y="36" textLength="481" lengthAdjust="spacingAndGlyphs" font-family="Consolas,'SF Mono',Menlo,'DejaVu Sans Mono','Courier New',monospace" font-size="22" fill="#8cc4ff" clip-path="url(#c0)">Building POS systems with Bakong KHQR</text>
+<rect class="cur" x="140" y="16" width="3" height="27" fill="#3B98FF" opacity="0">
+  <animate attributeName="x" values="140;623;623;140;140" keyTimes="0;0.11;0.19;0.245;1" dur="16s" begin="0s" repeatCount="indefinite"/>
+  <animate attributeName="opacity" values="1;0" keyTimes="0;0.25" calcMode="discrete" dur="16s" begin="0s" repeatCount="indefinite"/></rect>
+<clipPath id="c1"><rect x="178" y="0" width="0" height="56">
+  <animate attributeName="width" values="0;403;403;0;0" keyTimes="0;0.11;0.19;0.245;1" dur="16s" begin="4s" repeatCount="indefinite"/></rect></clipPath>
+<text x="178" y="36" textLength="403" lengthAdjust="spacingAndGlyphs" font-family="Consolas,'SF Mono',Menlo,'DejaVu Sans Mono','Courier New',monospace" font-size="22" fill="#8cc4ff" clip-path="url(#c1)">Laravel · React · Node.js · SQL</text>
+<rect class="cur" x="178" y="16" width="3" height="27" fill="#3B98FF" opacity="0">
+  <animate attributeName="x" values="178;583;583;178;178" keyTimes="0;0.11;0.19;0.245;1" dur="16s" begin="4s" repeatCount="indefinite"/>
+  <animate attributeName="opacity" values="1;0" keyTimes="0;0.25" calcMode="discrete" dur="16s" begin="4s" repeatCount="indefinite"/></rect>
+<clipPath id="c2"><rect x="120" y="0" width="0" height="56">
+  <animate attributeName="width" values="0;520;520;0;0" keyTimes="0;0.11;0.19;0.245;1" dur="16s" begin="8s" repeatCount="indefinite"/></rect></clipPath>
+<text x="120" y="36" textLength="520" lengthAdjust="spacingAndGlyphs" font-family="Consolas,'SF Mono',Menlo,'DejaVu Sans Mono','Courier New',monospace" font-size="22" fill="#8cc4ff" clip-path="url(#c2)">Turning real shop problems into software</text>
+<rect class="cur" x="120" y="16" width="3" height="27" fill="#3B98FF" opacity="0">
+  <animate attributeName="x" values="120;642;642;120;120" keyTimes="0;0.11;0.19;0.245;1" dur="16s" begin="8s" repeatCount="indefinite"/>
+  <animate attributeName="opacity" values="1;0" keyTimes="0;0.25" calcMode="discrete" dur="16s" begin="8s" repeatCount="indefinite"/></rect>
+<clipPath id="c3"><rect x="146" y="0" width="0" height="56">
+  <animate attributeName="width" values="0;468;468;0;0" keyTimes="0;0.11;0.19;0.245;1" dur="16s" begin="12s" repeatCount="indefinite"/></rect></clipPath>
+<text x="146" y="36" textLength="468" lengthAdjust="spacingAndGlyphs" font-family="Consolas,'SF Mono',Menlo,'DejaVu Sans Mono','Courier New',monospace" font-size="22" fill="#8cc4ff" clip-path="url(#c3)">Open to work in Phnom Penh, Cambodia</text>
+<rect class="cur" x="146" y="16" width="3" height="27" fill="#3B98FF" opacity="0">
+  <animate attributeName="x" values="146;616;616;146;146" keyTimes="0;0.11;0.19;0.245;1" dur="16s" begin="12s" repeatCount="indefinite"/>
+  <animate attributeName="opacity" values="1;0" keyTimes="0;0.25" calcMode="discrete" dur="16s" begin="12s" repeatCount="indefinite"/></rect>
+</svg>
