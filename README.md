@@ -95,7 +95,7 @@ I like software that solves real problems for local businesses: a cashier closin
 
 ## Education
 
-| When | |
+| When | Degree and school |
 |---|---|
 | **Now · Year 4** | Bachelor of Software Development · Norton University, Phnom Penh |
 | **2022** | High School Diploma · Srey Santhor High School, Kampong Cham |
