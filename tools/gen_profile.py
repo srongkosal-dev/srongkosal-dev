@@ -171,7 +171,7 @@ write("typing.svg", typing)
 lines = [("$ ", "whoami", "p"),
          ("", "srong kosal · software developer · phnom penh, cambodia", "o"),
          ("$ ", "ls ~/projects", "p"),
-         ("", "minimart-pos/   khmer-spot-shop/   pharmasys/   pagepilot/", "o"),
+         ("", "coffee-shop-pos/   khmer-spot-shop/   pharmasys/   pagepilot/", "o"),
          ("$ ", "cat stack.txt", "p"),
          ("", "laravel  react  node.js  express  mysql  sql-server", "o"),
          ("$ ", "./hire --role=developer --city=phnom-penh", "p"),
@@ -184,7 +184,7 @@ for i, (pr, tx, k) in enumerate(lines):
     tl.append(f'<text x="30" y="{y}" font-family="{MONO}" font-size="17" fill="{col}" xml:space="preserve">{pre}{tx}'
               f'<animate attributeName="opacity" values="0;0;1" keyTimes="0;{(0.3 + i * 0.45) / 4.4:.3f};1" dur="4.4s" fill="freeze"/></text>')
 th = 82 + len(lines) * 27 + 8
-terminal = f"""<svg xmlns="http://www.w3.org/2000/svg" width="900" height="{th + 22}" viewBox="0 0 900 {th + 22}" role="img" aria-label="Terminal: whoami, Srong Kosal, software developer in Phnom Penh; projects MiniMart POS, KHMER SPOT SHOP, PharmaSys, PagePilot; stack Laravel, React, Node.js, Express, MySQL, SQL Server; available now.">
+terminal = f"""<svg xmlns="http://www.w3.org/2000/svg" width="900" height="{th + 22}" viewBox="0 0 900 {th + 22}" role="img" aria-label="Terminal: whoami, Srong Kosal, software developer in Phnom Penh; projects Coffee Shop POS, KHMER SPOT SHOP, PharmaSys, PagePilot; stack Laravel, React, Node.js, Express, MySQL, SQL Server; available now.">
 <style>.cur{{animation:bl 1s steps(1) infinite}}@keyframes bl{{50%{{opacity:0}}}}{RM}</style>
 <rect x=".5" y=".5" width="899" height="{th + 21}" rx="14" fill="#0a1222" stroke="#22345a"/>
 <path d="M14.5,.5 H885.5 A14,14 0 0 1 899.5,14.5 V40 H.5 V14.5 A14,14 0 0 1 14.5,.5 Z" fill="#111d36"/>
@@ -217,34 +217,29 @@ def card(name, tag, title, sub1, sub2, art, css="", tsize=31):
     write(name, svg)
 
 
-r = random.Random(42)
-bars, bx = [], 412
-while bx < 486:
-    w = r.choice([1.5, 1.5, 2.5, 3.5])
-    bars.append(f'<rect x="{bx}" y="96" width="{w}" height="54" fill="#0b1220"/>')
-    bx += w + r.choice([1.5, 2, 3])
-minimart_art = f"""
-<g transform="translate(0,0)">
- <path d="M318,46 H392 V176 L385,182 L378,176 L371,182 L364,176 L357,182 L350,176 L343,182 L336,176 L329,182 L322,176 L318,180 Z" fill="#f4f7fc"/>
- <rect x="328" y="58" width="40" height="6" rx="2" fill="#0f2547"/>
- <rect x="328" y="76" width="54" height="4" rx="2" fill="#c3cddd"/><rect x="328" y="88" width="46" height="4" rx="2" fill="#c3cddd"/>
- <rect x="328" y="100" width="52" height="4" rx="2" fill="#c3cddd"/><rect x="328" y="112" width="40" height="4" rx="2" fill="#c3cddd"/>
- <rect x="326" y="132" width="58" height="1.5" fill="#9aa7bd"/>
- <text x="328" y="148" font-family="{SANS}" font-size="10" font-weight="700" fill="#5a6a84">TOTAL</text><text x="328" y="165" font-family="{SANS}" font-size="14" font-weight="800" fill="#0f2547">$12.75</text>
-</g>
-<g class="lift">
- <rect x="402" y="56" width="94" height="132" rx="10" fill="#fff"/>
- <path d="M412,56 H486 A10,10 0 0 1 496,66 V80 H402 V66 A10,10 0 0 1 412,56 Z" fill="{BLUE}"/>
- <text x="449" y="73" text-anchor="middle" font-family="{SANS}" font-size="12" font-weight="800" letter-spacing="1.5" fill="#fff">SCAN</text>
- {"".join(bars)}
- <text x="449" y="163" text-anchor="middle" font-family="{MONO}" font-size="8" letter-spacing=".3" fill="#0f2547">8 850123 456789</text>
- <rect class="scan" x="406" y="94" width="86" height="2.5" fill="{RED}" opacity=".85"/>
- <text x="449" y="180" text-anchor="middle" font-family="{SANS}" font-size="12" font-weight="700" fill="#0f2547">$12.75</text>
+coffee_art = f"""
+<path d="M318,46 H400 V176 L393,182 L386,176 L379,182 L372,176 L365,182 L358,176 L351,182 L344,176 L337,182 L330,176 L324,182 L318,176 Z" fill="#f4f7fc"/>
+<rect x="328" y="58" width="44" height="6" rx="2" fill="#0f2547"/>
+<rect x="328" y="76" width="40" height="4" rx="2" fill="#c3cddd"/><rect x="378" y="76" width="12" height="4" rx="2" fill="#c3cddd"/>
+<rect x="328" y="88" width="34" height="4" rx="2" fill="#c3cddd"/><rect x="378" y="88" width="12" height="4" rx="2" fill="#c3cddd"/>
+<rect x="328" y="100" width="42" height="4" rx="2" fill="#c3cddd"/><rect x="378" y="100" width="12" height="4" rx="2" fill="#c3cddd"/>
+<rect x="326" y="116" width="66" height="1.5" fill="#9aa7bd"/>
+<text x="328" y="132" font-family="{SANS}" font-size="10" font-weight="700" fill="#5a6a84">TOTAL</text>
+<text x="328" y="149" font-family="{SANS}" font-size="15" font-weight="800" fill="#0f2547">$8.25</text>
+<text x="328" y="164" font-family="{SANS}" font-size="10" font-weight="700" fill="#a8632d">KHR 33,800</text>
+<ellipse cx="455" cy="192" rx="36" ry="5" fill="#000" opacity=".3"/>
+<g class="cup">
+ <path d="M420,84 H490 L482,190 H428 Z" fill="#f4f7fc"/>
+ <path d="M423.5,112 H486.5 L483,158 H427 Z" fill="#a8632d"/>
+ <ellipse cx="455" cy="135" rx="9" ry="13" transform="rotate(28 455 135)" fill="#f7e6d3"/>
+ <path d="M449,146 Q458,136 452,132 Q450,127 461,124" fill="none" stroke="#a8632d" stroke-width="2.4"/>
+ <rect x="414" y="74" width="82" height="12" rx="4" fill="#5b3418"/>
+ <path d="M422,74 L426,62 H484 L488,74 Z" fill="#6d4120"/>
+ <rect x="462" y="59" width="12" height="4" rx="2" fill="#3a200d"/>
 </g>"""
-card("card-minimart.svg", "POINT OF SALE", "MiniMart POS", "Store system with", "barcode checkout",
-     minimart_art,
-     ".scan{animation:scan 2.6s ease-in-out infinite}@keyframes scan{0%,100%{transform:translateY(0)}50%{transform:translateY(54px)}}"
-     ".lift{animation:lift 5s ease-in-out infinite}@keyframes lift{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}")
+card("card-coffee.svg", "POINT OF SALE", "Coffee Shop POS", "Checkout, recipes, stock", "and profit reports",
+     coffee_art,
+     ".cup{animation:cup 5s ease-in-out infinite}@keyframes cup{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}")
 
 ball = """
 <g class="ball"><g transform="translate(452,98)">

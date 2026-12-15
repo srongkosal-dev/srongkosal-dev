@@ -18,13 +18,13 @@
 
 I'm a fourth-year **Software Development** student at **Norton University** in Phnom Penh, Cambodia. I build complete web systems, from the database and API to the screens people use every day, mostly with **Laravel**, **React** and **Node.js**.
 
-I like software that solves real problems for local businesses: a cashier scanning barcodes to close a sale in seconds, a pharmacist checking stock in a **Khmer** interface, a shop owner running an online store without touching code.
+I like software that solves real problems for local businesses: a cashier taking an order in riel or dollars, a pharmacist checking stock in a **Khmer** interface, a shop owner running an online store without touching code.
 
 - **Right now:** finishing my degree and looking for a full-time software developer role
 - **Based in:** Phnom Penh, Cambodia
 - **Languages:** Khmer (native) · English
 
-<p align="center"><img src="assets/terminal.svg" width="100%" alt="Terminal: whoami → Srong Kosal, software developer, Phnom Penh. Projects: MiniMart POS, KHMER SPOT SHOP, PharmaSys, PagePilot. Stack: Laravel, React, Node.js, Express, MySQL, SQL Server. Available now." /></p>
+<p align="center"><img src="assets/terminal.svg" width="100%" alt="Terminal: whoami → Srong Kosal, software developer, Phnom Penh. Projects: Coffee Shop POS, KHMER SPOT SHOP, PharmaSys, PagePilot. Stack: Laravel, React, Node.js, Express, MySQL, SQL Server. Available now." /></p>
 
 <p align="center"><img src="assets/divider.svg" width="100%" alt="" /></p>
 
@@ -33,15 +33,15 @@ I like software that solves real problems for local businesses: a cashier scanni
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/srongkosal-dev/MiniMart"><img src="assets/card-minimart.svg" width="100%" alt="MiniMart POS, a store system with barcode checkout" /></a>
+<a href="https://github.com/srongkosal-dev/coffee-shop-pos"><img src="assets/card-coffee.svg" width="100%" alt="Coffee Shop POS: checkout, recipes, stock and profit reports" /></a>
 <p>
 <img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white" alt="Laravel" />
 <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
-<img src="https://img.shields.io/badge/MariaDB-003545?style=flat-square&logo=mariadb&logoColor=white" alt="MariaDB" />
+<img src="https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white" alt="SQL Server" />
 <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite" />
 </p>
-<p>Point of sale for grocery shops and mini-marts: barcode checkout with split cash, bank transfer and card payments, admin, manager and cashier roles, purchases, inventory and sales reports. Checkout is idempotent, so a retried request never sells twice.</p>
-<a href="https://github.com/srongkosal-dev/MiniMart"><b>View code →</b></a>
+<p>Coffee shop point of sale and back office in Khmer and English: drink options, split payments in riel and dollars, recipes that deduct stock automatically, purchases, expenses, and profit and loss reports. Backed by 105 automated tests.</p>
+<a href="https://github.com/srongkosal-dev/coffee-shop-pos"><b>View code →</b></a>
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/srongkosal-dev/Ecommerce"><img src="assets/card-spotshop.svg" width="100%" alt="KHMER SPOT SHOP, a football store with an admin panel" /></a>
