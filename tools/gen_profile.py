@@ -143,7 +143,7 @@ header = f"""<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="380" v
 write("header.svg", header)
 
 # ---------------- typing line ----------------
-phrases = ["Building POS systems with Bakong KHQR",
+phrases = ["Building POS systems for Cambodian shops",
            "Laravel · React · Node.js · SQL",
            "Turning real shop problems into software",
            "Open to work in Phnom Penh, Cambodia"]
@@ -218,16 +218,11 @@ def card(name, tag, title, sub1, sub2, art, css="", tsize=31):
 
 
 r = random.Random(42)
-qr = []
-for yy in range(15):
-    for xx in range(15):
-        fz = (yy < 5 and xx < 5) or (yy < 5 and xx > 9) or (yy > 9 and xx < 5)
-        if fz:
-            on = (yy in (0, 4, 10, 14) or xx in (0, 4, 10, 14) or (yy % 10 in (2,) and xx % 10 in (2,)))
-        else:
-            on = r.random() < 0.5
-        if on:
-            qr.append(f'<rect x="{411 + xx * 5}" y="{92 + yy * 5}" width="5" height="5" fill="#0b1220"/>')
+bars, bx = [], 412
+while bx < 486:
+    w = r.choice([1.5, 1.5, 2.5, 3.5])
+    bars.append(f'<rect x="{bx}" y="96" width="{w}" height="54" fill="#0b1220"/>')
+    bx += w + r.choice([1.5, 2, 3])
 minimart_art = f"""
 <g transform="translate(0,0)">
  <path d="M318,46 H392 V176 L385,182 L378,176 L371,182 L364,176 L357,182 L350,176 L343,182 L336,176 L329,182 L322,176 L318,180 Z" fill="#f4f7fc"/>
@@ -239,15 +234,16 @@ minimart_art = f"""
 </g>
 <g class="lift">
  <rect x="402" y="56" width="94" height="132" rx="10" fill="#fff"/>
- <path d="M412,56 H486 A10,10 0 0 1 496,66 V80 H402 V66 A10,10 0 0 1 412,56 Z" fill="#E1232E"/>
- <text x="449" y="73" text-anchor="middle" font-family="{SANS}" font-size="12" font-weight="800" letter-spacing="1.5" fill="#fff">KHQR</text>
- {"".join(qr)}
- <rect class="scan" x="406" y="90" width="86" height="2.5" fill="#E1232E" opacity=".8"/>
+ <path d="M412,56 H486 A10,10 0 0 1 496,66 V80 H402 V66 A10,10 0 0 1 412,56 Z" fill="{BLUE}"/>
+ <text x="449" y="73" text-anchor="middle" font-family="{SANS}" font-size="12" font-weight="800" letter-spacing="1.5" fill="#fff">SCAN</text>
+ {"".join(bars)}
+ <text x="449" y="163" text-anchor="middle" font-family="{MONO}" font-size="8" letter-spacing=".3" fill="#0f2547">8 850123 456789</text>
+ <rect class="scan" x="406" y="94" width="86" height="2.5" fill="{RED}" opacity=".85"/>
  <text x="449" y="180" text-anchor="middle" font-family="{SANS}" font-size="12" font-weight="700" fill="#0f2547">$12.75</text>
 </g>"""
-card("card-minimart.svg", "POINT OF SALE", "MiniMart POS", "Store system with", "Bakong KHQR payments",
+card("card-minimart.svg", "POINT OF SALE", "MiniMart POS", "Store system with", "barcode checkout",
      minimart_art,
-     ".scan{animation:scan 2.6s ease-in-out infinite}@keyframes scan{0%,100%{transform:translateY(0)}50%{transform:translateY(74px)}}"
+     ".scan{animation:scan 2.6s ease-in-out infinite}@keyframes scan{0%,100%{transform:translateY(0)}50%{transform:translateY(54px)}}"
      ".lift{animation:lift 5s ease-in-out infinite}@keyframes lift{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}")
 
 ball = """

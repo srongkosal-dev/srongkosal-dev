@@ -2,7 +2,7 @@
 
 <img src="assets/header.svg" width="100%" alt="Srong Kosal, Software Developer in Phnom Penh, Cambodia" />
 
-<img src="assets/typing.svg" alt="Building POS systems with Bakong KHQR · Laravel, React, Node.js, SQL · Turning real shop problems into software · Open to work in Phnom Penh" />
+<img src="assets/typing.svg" alt="Building POS systems for Cambodian shops · Laravel, React, Node.js, SQL · Turning real shop problems into software · Open to work in Phnom Penh" />
 
 <p>
   <a href="https://srongkosal-dev.github.io/portfolio/"><img src="https://img.shields.io/badge/Portfolio-Visit_my_site-3B98FF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
@@ -18,7 +18,7 @@
 
 I'm a fourth-year **Software Development** student at **Norton University** in Phnom Penh, Cambodia. I build complete web systems, from the database and API to the screens people use every day, mostly with **Laravel**, **React** and **Node.js**.
 
-I like software that solves real problems for local businesses: a cashier closing a sale with **Bakong KHQR**, a pharmacist checking stock in a **Khmer** interface, a shop owner running an online store without touching code.
+I like software that solves real problems for local businesses: a cashier scanning barcodes to close a sale in seconds, a pharmacist checking stock in a **Khmer** interface, a shop owner running an online store without touching code.
 
 - **Right now:** finishing my degree and looking for a full-time software developer role
 - **Based in:** Phnom Penh, Cambodia
@@ -33,14 +33,14 @@ I like software that solves real problems for local businesses: a cashier closin
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/srongkosal-dev/MiniMart"><img src="assets/card-minimart.svg" width="100%" alt="MiniMart POS, a store system with Bakong KHQR payments" /></a>
+<a href="https://github.com/srongkosal-dev/MiniMart"><img src="assets/card-minimart.svg" width="100%" alt="MiniMart POS, a store system with barcode checkout" /></a>
 <p>
 <img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white" alt="Laravel" />
 <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
 <img src="https://img.shields.io/badge/MariaDB-003545?style=flat-square&logo=mariadb&logoColor=white" alt="MariaDB" />
-<img src="https://img.shields.io/badge/Bakong_KHQR-E1232E?style=flat-square" alt="Bakong KHQR" />
+<img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite" />
 </p>
-<p>Point of sale for grocery shops and mini-marts: Dynamic KHQR checkout, admin, manager and cashier roles, purchases, inventory and sales reports. Checkout is idempotent, so a retried request never sells twice.</p>
+<p>Point of sale for grocery shops and mini-marts: barcode checkout with split cash, bank transfer and card payments, admin, manager and cashier roles, purchases, inventory and sales reports. Checkout is idempotent, so a retried request never sells twice.</p>
 <a href="https://github.com/srongkosal-dev/MiniMart"><b>View code →</b></a>
 </td>
 <td width="50%" valign="top">
@@ -71,7 +71,7 @@ I like software that solves real problems for local businesses: a cashier closin
 <h3>More on my GitHub</h3>
 <p><a href="https://github.com/srongkosal-dev/PagePilot"><b>PagePilot</b></a><br />Laravel and React dashboard that schedules Facebook Reels to many Pages through the official Meta Graph API. Queue workers, Docker, Redis.</p>
 <p><a href="https://github.com/srongkosal-dev/TikTokContentManager"><b>TikTok Content Manager</b></a><br />Python desktop app that organises downloaded videos with their captions and hashtags in a searchable library. SQLite, pytest, Windows installer.</p>
-<p><a href="https://github.com/srongkosal/First_mobile"><b>Flutter apps</b></a><br />My first mobile apps, built with Flutter and Dart.</p>
+<p><a href="https://github.com/srongkosal/First_mobile"><b>Flutter practice</b></a><br />A practice project from when I was learning Flutter and Dart.</p>
 <p><a href="https://srongkosal-dev.github.io/portfolio/"><b>See everything on my portfolio →</b></a></p>
 </td>
 </tr>
@@ -82,7 +82,7 @@ I like software that solves real problems for local businesses: a cashier closin
 ## Tech stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=php,laravel,react,js,html,css,tailwind,bootstrap,vite,nodejs,express,mysql,sqlite,git,github,java,cpp,python,flutter,docker&perline=10" alt="PHP, Laravel, React, JavaScript, HTML, CSS, Tailwind CSS, Bootstrap, Vite, Node.js, Express, MySQL, SQLite, Git, GitHub, Java, C++, Python, Flutter, Docker" />
+  <img src="https://skillicons.dev/icons?i=php,laravel,react,js,html,css,tailwind,bootstrap,vite,nodejs,express,mysql,sqlite,git,github,java&perline=8" alt="PHP, Laravel, React, JavaScript, HTML, CSS, Tailwind CSS, Bootstrap, Vite, Node.js, Express, MySQL, SQLite, Git, GitHub, Java" />
 </p>
 
 | Area | What I use |
@@ -91,7 +91,7 @@ I like software that solves real problems for local businesses: a cashier closin
 | **Front end** | React · JavaScript · HTML · CSS · Tailwind CSS · Bootstrap · Vite |
 | **Databases** | MySQL · MariaDB · SQL Server · SQLite · Oracle · ER diagrams |
 | **Testing and tools** | PHPUnit feature tests · manual testing · Git · Composer · npm · XAMPP |
-| **For Cambodian businesses** | Bakong KHQR payments · Khmer-language interfaces · point-of-sale workflows |
+| **For Cambodian businesses** | Khmer-language interfaces · point-of-sale workflows · online stores |
 
 ## Education
 
